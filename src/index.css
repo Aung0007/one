@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+
+
+@font-face {
+    font-family: 'PPNeueBit-Bold';
+    src: url('./assets/font/6864f039b26f4afedada6beb_PPNeueBit-Bold.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
